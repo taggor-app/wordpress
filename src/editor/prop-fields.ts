@@ -199,3 +199,14 @@ export function savedAttributes(raw: unknown): SavedAttributes {
     ),
   );
 }
+
+/**
+ * The saved content of a block, read from its untrusted `content` attribute.
+ *
+ * Inputs: whatever the post holds. Output: the text when it is a string, an empty string
+ * otherwise (a block saved before the content existed has none). The server filters it with
+ * `wp_kses_post` before it writes it inside the tag. Errors: none. Side effects: none.
+ */
+export function savedContent(raw: unknown): string {
+  return typeof raw === "string" ? raw : "";
+}

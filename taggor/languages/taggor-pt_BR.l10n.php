@@ -53,6 +53,8 @@ return array(
 		'Taggor is unavailable right now. Your pages and the components already on them keep working; try again in a few minutes.' => 'O Taggor está indisponível agora. As suas páginas e os componentes que já estão nelas continuam funcionando; tente de novo em alguns minutos.',
 		'Taggor refused the API key. It may have been revoked: create a new key in the Taggor portal and connect again.' => 'O Taggor recusou a chave de API. Ela pode ter sido revogada: crie uma chave nova no portal do Taggor e conecte de novo.',
 		'Taggor site' => 'Site do Taggor',
+		'Text inside the component' => 'Texto dentro do componente',
+		'Text inside the component (optional)' => 'Texto dentro do componente (opcional)',
 		'That is not a Taggor API key. A key starts with tgr_live_ and is shown once, when it is created.' => 'Isso não é uma chave de API do Taggor. Uma chave começa com tgr_live_ e aparece uma única vez, quando é criada.',
 		'The API key is saved. Now choose the Taggor site this WordPress site shows.' => 'A chave de API está salva. Agora escolha o site do Taggor que este site WordPress mostra.',
 		'The API key lacks a permission. Create a key with the permissions Read sites and Read components.' => 'Falta uma permissão na chave de API. Crie uma chave com as permissões Ler sites e Ler componentes.',

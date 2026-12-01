@@ -15,7 +15,7 @@ Load the snippet of your Taggor site and place Taggor components with a block or
 Taggor is where AI agents publish components for websites: your agent writes a component (a form, a calculator, a banner, a whole section), Taggor builds, hosts and versions it, and one snippet per site delivers it. This plugin connects a WordPress site to a site of your Taggor workspace.
 
 * **The snippet, once on every public page.** The plugin adds the loader of your Taggor site to every public page. A checkbox in the editor turns it off for one page.
-* **A block.** The "Taggor component" block lists the components attached to your Taggor site, builds a form from the props each component declares, and shows the real component in the editor.
+* **A block.** The "Taggor component" block lists the components attached to your Taggor site, builds a form from the props each component declares, and shows the real component in the editor. Text typed under the component goes inside its tag in the page's HTML, like the content of the shortcode.
 * **A shortcode.** `[taggor component="faq-accordion" multiple /]` writes the component's tag anywhere a shortcode works, page builders included. Every other attribute becomes an attribute of the tag.
 * **Production and Staging.** A Taggor site has two environments. Choose Production on the live website and Staging on a test copy.
 * **Your site keeps working when Taggor does not answer.** Public pages never wait for Taggor: the server makes no request to Taggor while it builds a page.
@@ -64,7 +64,7 @@ As attributes, in the form the component documents: `[taggor component="promo-ba
 
 = How do I give a component fallback content? =
 
-Write it between `[taggor component="faq-accordion"]` and `[/taggor]`: it becomes the content of the component's tag, which a visitor sees until the component loads. Keep the closing slash on every short shortcode of that page (`[taggor … /]`): without it, WordPress reads everything up to the next `[/taggor]` as the content of the first one.
+In the block, type it in the text area under the component. In a shortcode, write it between `[taggor component="faq-accordion"]` and `[/taggor]`. Either way it becomes the content of the component's tag, written into the page by your server, so it is in the HTML before any script runs, and a visitor sees it until the component loads. The block filters the text the way WordPress filters post content, and it never becomes an attribute. Keep the closing slash on every short shortcode of that page (`[taggor … /]`): without it, WordPress reads everything up to the next `[/taggor]` as the content of the first one.
 
 = A component does not appear. =
 
@@ -77,6 +77,13 @@ Yes. The shortcode works in any builder that runs shortcodes, and the loader is 
 = Does it work on a multisite network? =
 
 Yes. Each site of the network has its own connection and its own Taggor site. Connecting a site lets that Taggor workspace's components run on its pages, so only users WordPress allows to add unfiltered HTML can open the Taggor settings: on a network, the super admin. The same holds on a single site that sets `DISALLOW_UNFILTERED_HTML`.
+
+== Screenshots ==
+
+1. Settings, Taggor: paste an API key that only reads, and press Connect.
+2. Choose your Taggor site and its environment; the screen lists the components that run on this website, each with its shortcode.
+3. The "Taggor component" block in the block editor: pick a component, fill its props, and see the real component in the canvas.
+4. The public page, with the component loaded by your Taggor site's snippet.
 
 == Changelog ==
 

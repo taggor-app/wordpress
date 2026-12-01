@@ -76,15 +76,21 @@ final class Block {
 	/**
 	 * Renders one block: the component's tag with the saved attributes.
 	 *
-	 * @param mixed $attributes The block's attributes: `component` (the tag) and `attributes`
-	 *                          (attribute name to text, or `true` for an HTML boolean).
-	 * @return string The same HTML the shortcode writes for the same tag and attributes; an empty
-	 *                string while no component is chosen. No side effects.
+	 * @param mixed $attributes The block's attributes: `component` (the tag), `attributes`
+	 *                          (attribute name to text, or `true` for an HTML boolean) and
+	 *                          `content` (the text the editor typed for the inside of the tag).
+	 * @return string The same HTML the shortcode writes for the same tag, attributes and content
+	 *                (its enclosing form); an empty string while no component is chosen. The
+	 *                content goes through `wp_kses_post` and is never an attribute. No side effects.
 	 */
 	public function render( $attributes ): string {
 		$attributes = is_array( $attributes ) ? $attributes : array();
 		$values     = $attributes['attributes'] ?? array();
-		return Tag_Renderer::render( $attributes['component'] ?? '', is_array( $values ) ? $values : array() );
+		$content    = $attributes['content'] ?? '';
+		// The content lives in the block's comment, which WordPress does not filter when a post
+		// is saved, so it is filtered here, on every view.
+		$inner = is_string( $content ) ? wp_kses_post( $content ) : '';
+		return Tag_Renderer::render( $attributes['component'] ?? '', is_array( $values ) ? $values : array(), $inner );
 	}
 
 	/**

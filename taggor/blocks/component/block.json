@@ -11,7 +11,8 @@
   "textdomain": "taggor",
   "attributes": {
     "component": { "type": "string", "default": "" },
-    "attributes": { "type": "object", "default": {} }
+    "attributes": { "type": "object", "default": {} },
+    "content": { "type": "string", "default": "" }
   },
   "supports": { "html": false, "className": false, "customClassName": false, "reusable": true },
   "editorScript": "file:./index.js",

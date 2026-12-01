@@ -50,6 +50,7 @@ interface WordPress {
   readonly blockEditor: {
     readonly useBlockProps: (props?: Record<string, unknown>) => Record<string, unknown>;
     readonly InspectorControls: object;
+    readonly RichText: object;
   };
   readonly components: Readonly<
     Record<
@@ -79,7 +80,7 @@ declare const wp: WordPress;
 
 export const { createElement, useEffect, useRef, useState } = wp.element;
 export const { registerBlockType } = wp.blocks;
-export const { InspectorControls, useBlockProps } = wp.blockEditor;
+export const { InspectorControls, RichText, useBlockProps } = wp.blockEditor;
 export const {
   Button,
   Disabled,

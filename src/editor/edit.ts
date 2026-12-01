@@ -17,6 +17,7 @@ import {
   orphanAttributes,
   propFields,
   savedAttributes,
+  savedContent,
   type PropField,
   type SavedAttributes,
 } from "./prop-fields.ts";
@@ -31,6 +32,7 @@ import {
   Notice,
   PanelBody,
   Placeholder,
+  RichText,
   SelectControl,
   Spinner,
   sprintf,
@@ -130,6 +132,29 @@ function Preview({ tag, attributes }: { tag: string; attributes: SavedAttributes
     null,
     createElement("div", { ref: container, className: "taggor-block-preview" }),
   );
+}
+
+/**
+ * The text that goes inside the component's tag. Stored as a block attribute (not as inner
+ * blocks), so a block saved before it existed stays valid, and written into the page's HTML by
+ * the server, where it is there before any script runs.
+ */
+function ContentField({
+  value,
+  onChange,
+}: {
+  value: string;
+  onChange: (content: string) => void;
+}): Rendered {
+  return createElement(RichText, {
+    tagName: "div",
+    className: "taggor-block-content",
+    value,
+    onChange,
+    allowedFormats: ["core/bold", "core/italic", "core/link"],
+    placeholder: __("Text inside the component (optional)", "taggor"),
+    "aria-label": __("Text inside the component", "taggor"),
+  });
 }
 
 /** The component picker: the attached components by tag, or a spinner while they load. */
@@ -248,7 +273,7 @@ function NotConnected({ settingsUrl }: { settingsUrl: string | null }): Rendered
  * The block's `edit`.
  *
  * Inputs: the editor's block props; the saved `component` and `attributes` are untrusted and read
- * through `isComponentTag` and `savedAttributes`. Output: the block in the canvas (a placeholder
+ * through `isComponentTag`, `savedAttributes` and `savedContent`. Output: the block in the canvas (a placeholder
  * with the picker until a component is chosen, then the live preview, under the notices of
  * `blockNotices`) and its sidebar (the picker and one control per prop). Side effects: reads the
  * plugin's REST routes, and `setAttributes` when the person picks a component or edits a prop.
@@ -276,6 +301,7 @@ export function Edit({ attributes, setAttributes }: BlockEditProps): Rendered {
   const save = (next: SavedAttributes): void => {
     setAttributes({ attributes: next });
   };
+  const content = savedContent(attributes["content"]);
   const picker = createElement(Picker, { catalog, value: tag, onChange: pick });
 
   return createElement(
@@ -309,5 +335,13 @@ export function Edit({ attributes, setAttributes }: BlockEditProps): Rendered {
           picker,
         )
       : createElement(Preview, { tag, attributes: saved }),
+    tag === ""
+      ? null
+      : createElement(ContentField, {
+          value: content,
+          onChange: (next: string) => {
+            setAttributes({ content: next });
+          },
+        }),
   );
 }

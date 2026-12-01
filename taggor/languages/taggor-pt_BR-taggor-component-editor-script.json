@@ -24,6 +24,8 @@
       "Taggor is not connected to a site. An administrator connects it in Settings, Taggor.": [
         "O Taggor não está conectado a um site. Um administrador o conecta em Configurações, Taggor."
       ],
+      "Text inside the component": ["Texto dentro do componente"],
+      "Text inside the component (optional)": ["Texto dentro do componente (opcional)"],
       "The block keeps %s.": ["O bloco mantém %s."],
       "The block keeps the component's default.": ["O bloco mantém o padrão do componente."],
       "The component %s is not attached to the Taggor site any more. Visitors see only what the page puts in its place. Attach it again in Taggor, or choose another component.": [

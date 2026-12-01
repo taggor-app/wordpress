@@ -209,6 +209,14 @@ msgstr "O Taggor recusou a chave de API. Ela pode ter sido revogada: crie uma ch
 msgid "Taggor site"
 msgstr "Site do Taggor"
 
+#: src/editor/edit.ts
+msgid "Text inside the component"
+msgstr "Texto dentro do componente"
+
+#: src/editor/edit.ts
+msgid "Text inside the component (optional)"
+msgstr "Texto dentro do componente (opcional)"
+
 #: taggor/includes/class-admin-page.php
 msgid "That is not a Taggor API key. A key starts with tgr_live_ and is shown once, when it is created."
 msgstr "Isso não é uma chave de API do Taggor. Uma chave começa com tgr_live_ e aparece uma única vez, quando é criada."

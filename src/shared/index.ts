@@ -21,6 +21,11 @@ export {
   readLoaderSnippet,
   type LoaderSnippetParts,
 } from "./loader.js";
+export {
+  PREVIEW_HINT_DELAY_MS,
+  PREVIEW_NOTE_MESSAGES,
+  type PreviewNoteKey,
+} from "./preview-note.js";
 export { checkPlacement, type PlacementCheck, type PlacementRefusal } from "./placement.js";
 export { INVALID_SITE_KEY_TEXT } from "./site-key.js";
 export { isAttributeName, isComponentTag } from "./tag-rules.js";
