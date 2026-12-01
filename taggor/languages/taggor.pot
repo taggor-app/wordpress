@@ -1,0 +1,332 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Taggor 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/taggor\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: taggor\n"
+
+#: taggor/includes/class-admin-page.php
+msgid "API key"
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "Archived in Taggor"
+msgstr ""
+
+#: src/editor/edit.ts
+msgid "Choose a component"
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "Choose a site from the list and one of its two environments."
+msgstr ""
+
+#: src/editor/edit.ts
+msgid "Choose one of the components attached to your Taggor site."
+msgstr ""
+
+#: src/editor/edit.ts
+#: taggor/includes/class-admin-page.php
+msgid "Component"
+msgstr ""
+
+#: taggor/includes/class-page-opt-out.php
+msgid "Components placed on this page stay as plain tags and show only their fallback content."
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "Connect"
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "Connect this WordPress site to a site of your Taggor workspace. The plugin then loads the Taggor snippet on every public page, and you place components with the Taggor block or the [taggor] shortcode."
+msgstr ""
+
+#. translators: %s: the first characters of the API key, as the Taggor portal lists it.
+#: taggor/includes/class-admin-page.php
+msgid "Connected with the API key %s…"
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "Connection"
+msgstr ""
+
+#: src/editor/prop-control.ts
+msgid "Default"
+msgstr ""
+
+#: src/editor/prop-control.ts
+msgid "Default: %s"
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "Disconnect"
+msgstr ""
+
+#: taggor/includes/class-page-opt-out.php
+msgid "Do not load Taggor on this page"
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "Environment"
+msgstr ""
+
+#. translators: 1: the name of the Taggor site, 2: Production or Staging, 3: the site key.
+#: taggor/includes/class-admin-page.php
+msgid "Every public page loads the snippet of %1$s, %2$s environment (site key %3$s)."
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "In the Taggor portal, open Settings, API keys, and create a key with only the permissions Read sites and Read components. The plugin only reads; it never changes anything in Taggor."
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "In the block editor, add the Taggor component block. Anywhere else, paste the shortcode and add the component's props as attributes."
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "Live"
+msgstr ""
+
+#. translators: Description of the plugin
+#: taggor/taggor.php
+msgid "Loads the snippet of your Taggor site and places Taggor components with a shortcode or a block."
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "No component is attached to this Taggor site. Attach one in the Taggor portal or ask your agent to."
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "No site to choose from. Create a site in the Taggor portal, or try again when Taggor answers."
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "No version published for this environment"
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "On this website"
+msgstr ""
+
+#: src/editor/edit.ts
+msgid "Open the Taggor settings"
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "Production"
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "Production: this is the live website. It shows the Production version of each component."
+msgstr ""
+
+#: src/editor/edit.ts
+msgid "Props"
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "Read again from Taggor"
+msgstr ""
+
+#: src/editor/edit.ts
+msgid "Remove them"
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "Save"
+msgstr ""
+
+#. translators: %s: a list of HTML attribute names.
+#: src/editor/edit.ts
+msgid "Saved attributes the current version of the component does not declare: %s."
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "Saved. Taggor now loads on every public page of this site."
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "Settings"
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "Shortcode"
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "Site"
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "Staging"
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "Staging: this is a test copy of the website. It shows the Staging version of each component."
+msgstr ""
+
+#. translators: Plugin Name of the plugin
+#: taggor/includes/class-admin-page.php
+#: taggor/includes/class-page-opt-out.php
+#: taggor/taggor.php
+msgid "Taggor"
+msgstr ""
+
+#: src/editor/edit.ts
+msgid "Taggor component"
+msgstr ""
+
+#: taggor/includes/class-messages.php
+msgid "Taggor gave an answer this plugin does not understand. Update the plugin."
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "Taggor is disconnected. No page loads it any more."
+msgstr ""
+
+#: src/editor/edit.ts
+msgid "Taggor is not connected to a site. An administrator connects it in Settings, Taggor."
+msgstr ""
+
+#: taggor/includes/class-messages.php
+msgid "Taggor is not connected to a site. Connect it in Settings, Taggor."
+msgstr ""
+
+#: taggor/includes/class-messages.php
+msgid "Taggor is unavailable right now. Your pages and the components already on them keep working; try again in a few minutes."
+msgstr ""
+
+#: taggor/includes/class-messages.php
+msgid "Taggor refused the API key. It may have been revoked: create a new key in the Taggor portal and connect again."
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "Taggor site"
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "That is not a Taggor API key. A key starts with tgr_live_ and is shown once, when it is created."
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "The API key is saved. Now choose the Taggor site this WordPress site shows."
+msgstr ""
+
+#: taggor/includes/class-messages.php
+msgid "The API key lacks a permission. Create a key with the permissions Read sites and Read components."
+msgstr ""
+
+#. translators: %s: the hostname of this website.
+#: taggor/includes/class-admin-page.php
+msgid "The address of this website, %s, is not in the allowed domains of this environment of the Taggor site, so components do not load here. Add the domain to the site in the Taggor portal, then press Read again from Taggor."
+msgstr ""
+
+#. translators: %s: the value of a component prop that the block keeps.
+#: src/editor/prop-control.ts
+msgid "The block keeps %s."
+msgstr ""
+
+#: src/editor/prop-control.ts
+msgid "The block keeps the component's default."
+msgstr ""
+
+#. translators: %s: the tag of a component, such as faq-accordion.
+#: src/editor/edit.ts
+msgid "The component %s is not attached to the Taggor site any more. Visitors see only what the page puts in its place. Attach it again in Taggor, or choose another component."
+msgstr ""
+
+#: src/editor/edit.ts
+msgid "The list of Taggor components could not be read. Reload the editor to try again."
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "The site and its components were read from Taggor again."
+msgstr ""
+
+#: src/editor/problem-text.ts
+msgid "This JSON does not have the shape the prop declares."
+msgstr ""
+
+#: src/editor/edit.ts
+msgid "This component has no props."
+msgstr ""
+
+#: taggor/includes/class-messages.php
+msgid "This component has no published version for the environment of this site."
+msgstr ""
+
+#: taggor/includes/class-messages.php
+msgid "This component is not attached to the Taggor site any more."
+msgstr ""
+
+#: src/editor/edit.ts
+msgid "This component is not live on this website: it is turned off, archived or has no published version for this environment in Taggor."
+msgstr ""
+
+#: src/editor/problem-text.ts
+msgid "This is not a valid value for the prop."
+msgstr ""
+
+#: src/editor/problem-text.ts
+msgid "This prop takes a whole number."
+msgstr ""
+
+#: taggor/includes/class-messages.php
+msgid "This site or component was not found in Taggor."
+msgstr ""
+
+#: src/editor/problem-text.ts
+msgid "This value is above the maximum the prop accepts."
+msgstr ""
+
+#: src/editor/problem-text.ts
+msgid "This value is below the minimum the prop accepts."
+msgstr ""
+
+#: src/editor/problem-text.ts
+msgid "This value is not one the prop accepts."
+msgstr ""
+
+#: src/editor/problem-text.ts
+msgid "This value is too long for the prop."
+msgstr ""
+
+#: src/editor/problem-text.ts
+msgid "This value is too short for the prop."
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "Turned off for this site in Taggor"
+msgstr ""
+
+#: taggor/includes/class-admin-page.php
+msgid "You are not allowed to change the Taggor settings."
+msgstr ""
+
+#: taggor/blocks/component/block.json
+msgctxt "block description"
+msgid "One of the components attached to your Taggor site, with its props."
+msgstr ""
+
+#: taggor/blocks/component/block.json
+msgctxt "block keyword"
+msgid "component"
+msgstr ""
+
+#: taggor/blocks/component/block.json
+msgctxt "block keyword"
+msgid "embed"
+msgstr ""
+
+#: taggor/blocks/component/block.json
+msgctxt "block keyword"
+msgid "taggor"
+msgstr ""
+
+#: taggor/blocks/component/block.json
+msgctxt "block title"
+msgid "Taggor component"
+msgstr ""

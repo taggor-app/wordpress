@@ -1,0 +1,7 @@
+/*
+ * Editor styles of the Taggor component block: only what the WordPress components do
+ * not give. A prop whose value was refused shows its reason in WordPress's own alert color.
+ */
+.taggor-prop--refused .components-base-control__help {
+  color: #cc1818;
+}

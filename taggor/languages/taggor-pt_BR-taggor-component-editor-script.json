@@ -1,0 +1,55 @@
+{
+  "domain": "messages",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "messages",
+        "lang": "pt_BR",
+        "plural-forms": "nplurals=2; plural=(n > 1);"
+      },
+      "Choose a component": ["Escolha um componente"],
+      "Choose one of the components attached to your Taggor site.": [
+        "Escolha um dos componentes anexados ao seu site do Taggor."
+      ],
+      "Component": ["Componente"],
+      "Default": ["Padrão"],
+      "Default: %s": ["Padrão: %s"],
+      "Open the Taggor settings": ["Abrir as configurações do Taggor"],
+      "Props": ["Props"],
+      "Remove them": ["Remover"],
+      "Saved attributes the current version of the component does not declare: %s.": [
+        "Atributos salvos que a versão atual do componente não declara: %s."
+      ],
+      "Taggor component": ["Componente do Taggor"],
+      "Taggor is not connected to a site. An administrator connects it in Settings, Taggor.": [
+        "O Taggor não está conectado a um site. Um administrador o conecta em Configurações, Taggor."
+      ],
+      "The block keeps %s.": ["O bloco mantém %s."],
+      "The block keeps the component's default.": ["O bloco mantém o padrão do componente."],
+      "The component %s is not attached to the Taggor site any more. Visitors see only what the page puts in its place. Attach it again in Taggor, or choose another component.": [
+        "O componente %s não está mais anexado ao site do Taggor. Os visitantes veem só o que a página põe no lugar dele. Anexe-o de novo no Taggor, ou escolha outro componente."
+      ],
+      "The list of Taggor components could not be read. Reload the editor to try again.": [
+        "Não foi possível ler a lista de componentes do Taggor. Recarregue o editor para tentar de novo."
+      ],
+      "This JSON does not have the shape the prop declares.": [
+        "Este JSON não tem a forma que a prop declara."
+      ],
+      "This component has no props.": ["Este componente não tem props."],
+      "This component is not live on this website: it is turned off, archived or has no published version for this environment in Taggor.": [
+        "Este componente não está no ar neste site: ele está desligado, arquivado ou sem versão publicada para este ambiente no Taggor."
+      ],
+      "This is not a valid value for the prop.": ["Este não é um valor válido para a prop."],
+      "This prop takes a whole number.": ["Esta prop aceita um número inteiro."],
+      "This value is above the maximum the prop accepts.": [
+        "Este valor está acima do máximo que a prop aceita."
+      ],
+      "This value is below the minimum the prop accepts.": [
+        "Este valor está abaixo do mínimo que a prop aceita."
+      ],
+      "This value is not one the prop accepts.": ["Este valor não é um dos que a prop aceita."],
+      "This value is too long for the prop.": ["Este valor é longo demais para a prop."],
+      "This value is too short for the prop.": ["Este valor é curto demais para a prop."]
+    }
+  }
+}

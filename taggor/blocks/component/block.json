@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "taggor/component",
+  "version": "0.1.0",
+  "title": "Taggor component",
+  "category": "widgets",
+  "icon": "screenoptions",
+  "description": "One of the components attached to your Taggor site, with its props.",
+  "keywords": ["taggor", "component", "embed"],
+  "textdomain": "taggor",
+  "attributes": {
+    "component": { "type": "string", "default": "" },
+    "attributes": { "type": "object", "default": {} }
+  },
+  "supports": { "html": false, "className": false, "customClassName": false, "reusable": true },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./editor.css"
+}
